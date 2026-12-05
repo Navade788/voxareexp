@@ -1,0 +1,113 @@
+# Python virtual environments and local environments
+.venv/
+.venv
+venv/
+venv.bak/
+env/
+env.bak/
+ENV/
+conda-meta/
+.Python
+__pypackages__/
+.env
+.env.*
+!.env.example
+.envrc
+
+# Byte-compiled / optimized / DLL / build artifacts
+__pycache__/
+*.py[codz]
+*$py.class
+*.so
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit tests, type checkers, linters, coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py.cover
+*.lcov
+.hypothesis/
+cover/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+cython_debug/
+
+# Logs and temporary files
+*.log
+*.mo
+*.pot
+tempCodeRunnerFile.py
+.pypirc
+.ipynb_checkpoints
+profile_default/
+ipython_config.py
+.abstra/
+.streamlit/secrets.toml
+
+# Speech and ML models (large local downloads at repo root; keep backend/models/ tracked)
+/models/
+vosk-model*/
+*.zip
+*.tar.gz
+
+# React / Vite / Node (for dashboard/)
+dashboard/node_modules/
+dashboard/dist/
+dashboard/.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editors and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Duplicate misspelled screenshots folder (originals preserved locally; tracked under assets/screenshots/)
+assests/
+
+# Local diagnostic overlay renders (Stage 2 vision diagnostics)
+debug/
+
+# Personal voice benchmark audio recordings and local manifest (never commit personal audio)
+assets/audio/benchmark/*.wav
+assets/audio/benchmark/*.mp3
+assets/audio/benchmark/*.ogg
+assets/audio/benchmark/manifest.json
